@@ -24,7 +24,7 @@ flowchart TD
     DRIVE --> CLIENT["Client de bureau"]
 ```
 
-Les services sont regroupés par fonction dans des conteneurs Linux. Cette organisation facilite leur administration et limite les dépendances entre les services. Le schéma est volontairement simplifié et ne représente ni le plan réseau réel ni les règles d'accès.
+Les services sont regroupés par fonction dans des conteneurs Linux. Cette organisation facilite leur administration et limite les dépendances entre les services.
 
 ## Services et technologies
 
@@ -42,8 +42,6 @@ MiniDrive est une application personnelle de gestion et de partage de fichiers. 
 ## Administration et sécurité
 
 Le projet met en pratique la séparation des services, le filtrage réseau, l'utilisation de comptes dédiés pour certains services, l'accès distant par VPN et la sauvegarde chiffrée. Ces mesures réduisent les risques mais ne remplacent pas la mise à jour régulière, la vérification des sauvegardes et une revue de sécurité continue.
-
-Cette présentation ne publie volontairement ni adresses réseau, ni noms de comptes ou de machines, ni ports exposés, ni chemins internes, ni fichiers de configuration. Les procédures d'installation propres au réseau personnel restent privées.
 
 ## Compétences mises en pratique
 
